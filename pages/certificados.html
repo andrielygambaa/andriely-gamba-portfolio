@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+
+  <script>
+    (function () {
+      var m = document.cookie.match(/(?:^|; )theme=([^;]*)/);
+      var t = m ? decodeURIComponent(m[1]) : (window.matchMedia && window.matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light");
+      document.documentElement.setAttribute("data-theme", t);
+    })();
+  </script>
+
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Certificados · Andriely Gamba</title>
+  <meta name="description" content="Certificados e cursos concluídos por Andriely Gamba." />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Anton&family=Baloo+2:wght@500;600;700;800&family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="../css/style.css" />
+</head>
+<body>
+
+  <!-- ============ NAV ============ -->
+  <header class="nav-wrap">
+    <nav class="nav-pill" aria-label="Navegação principal">
+      <a href="../index.html" class="nav-logo">AG<span class="dot">.</span></a>
+
+      <div class="nav-right">
+        <button class="theme-toggle" id="themeToggle" aria-label="Alternar modo claro/escuro" title="Alternar modo claro/escuro">🌙</button>
+
+        <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="navLinks" aria-label="Abrir menu">
+          <span></span><span></span><span></span>
+        </button>
+
+        <ul class="nav-links" id="navLinks">
+          <li><a href="../index.html">Home</a></li>
+          <li><a href="sobre.html">Sobre</a></li>
+          <li><a href="projetos.html">Projetos</a></li>
+          <li><a href="certificados.html" class="active">Certificados</a></li>
+          <li><a href="contato.html">Contato</a></li>
+        </ul>
+      </div>
+    </nav>
+  </header>
+
+  <!-- ============ CABEÇALHO ============ -->
+  <section class="page-head halftone">
+    <div class="deco float" style="top:14%; left:9%; width:30px;">
+      <svg viewBox="0 0 24 24"><path d="M12 1l2.7 6.6L21 9l-5 4.6L17.4 21 12 17.3 6.6 21 8 13.6 3 9l6.3-1.4L12 1z" fill="var(--yellow)" stroke="var(--ink)" stroke-width="1.4"/></svg>
+    </div>
+    <div class="deco float-slow" style="top:18%; right:10%; width:32px;">
+      <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="10" fill="var(--purple)" stroke="var(--ink)" stroke-width="1.4"/></svg>
+    </div>
+    <div class="wrap">
+      <span class="eyebrow badge">cursos concluídos</span>
+      <h1 class="stamp" style="margin-top:16px; font-size:clamp(2.6rem,10vw,5.5rem);">Certificados</h1>
+    </div>
+  </section>
+
+  <!-- ============ GRID DE CERTIFICADOS ============ -->
+  <section class="band band-paper">
+    <div class="wrap">
+
+      <p class="postit reveal">
+        Nesta parte, você encontrará os certificados que conquistei ao longo da minha trajetória, representando cursos, aprendizados e experiências que contribuíram para o meu desenvolvimento pessoal e profissional.
+      </p>
+
+      <div class="grid-2">
+
+        <!-- ---------- CERTIFICADO 1 ---------- -->
+        <div class="card-pop tape-card reveal">
+          <div class="tape" style="left:50%;"></div>
+          <div class="thumb-slot" style="aspect-ratio:4/3;"><img src="../img/Certificado EXCEL Oficial.png" alt="Certificado Tetra Educação"></div>
+          <div class="cert-meta">
+            <span>Tetra Educação</span>
+            <span>08/2026</span>
+          </div>
+          <h3 style="font-size:1.15rem;">Imersão Excel Automate</h3>
+          <p style="margin-top:6px;">O curso Imersão Excel Automate ensinou conceitos de automação no Excel, criando soluções para otimizar tarefas e tornar processos mais rápidos e eficientes.</p>
+
+          <details class="more">
+            <summary class="btn btn-outline">Ver mais ↓</summary>
+            <div class="more-content">
+              <p><strong>Carga horária:</strong> 8 horas<br>
+              <strong>Principais tópicos aprendidos:</strong> automação de tarefas no Excel, criação de soluções automatizadas e otimização de processos.<br>
+              <strong>Por que esse curso importa para mim:</strong> porque ampliou meus conhecimentos em Excel e me ensinou a tornar tarefas mais rápidas, práticas e eficientes.
+</p>
+              <div class="card-actions">
+                <a href="#" class="btn btn-blue">Ver certificado ↗</a>
+              </div>
+            </div>
+          </details>
+        </div>
+
+        <!-- ---------- CERTIFICADO 2 ---------- -->
+        <div class="card-pop tape-card reveal">
+          <div class="tape" style="left:50%; background:rgba(255,62,138,0.75);"></div>
+          <div class="thumb-slot" style="aspect-ratio:4/3;"><img src="../img/Certificado AWS.png" alt=" Certificado AWS"></div>
+          <div class="cert-meta">
+            <span>AWS Training & Certification</span>
+            <span>03/2026</span>
+          </div>
+          <h3 style="font-size:1.15rem;">Introduction to Generative AI - Art of the Possible</h3>
+          <p style="margin-top:6px;">O curso <strong>Introduction to Generative AI – Art of the Possible</strong> apresentou os conceitos básicos de Inteligência Artificial Generativa e suas possibilidades de aplicação em diferentes áreas.
+</p>
+
+          <details class="more">
+            <summary class="btn btn-outline">Ver mais ↓</summary>
+            <div class="more-content">
+              <p><strong>Carga horária:</strong> 12 horas<br>
+              <strong>Principais tópicos aprendidos:</strong> conceitos de Inteligência Artificial Generativa, suas aplicações e possibilidades de uso.<br>
+              <strong>Por que esse curso importa para mim:</strong> porque ampliou meus conhecimentos sobre IA e mostrou como essa tecnologia pode ser utilizada para criar soluções inovadoras.</p>
+              <div class="card-actions">
+                <a href="#" class="btn btn-blue">Ver certificado ↗</a>
+              </div>
+            </div>
+          </details>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ FOOTER ============ -->
+  <footer>
+    <div class="wrap">
+      <div class="footer-top">
+        <div>
+          <div class="footer-title">Andriely Gamba</div>
+          <p style="opacity:0.7; margin-top:6px; max-width:320px;">Técnico em Informática · UNASP Hortolândia</p>
+        </div>
+        <div class="footer-links">
+          <a href="../index.html">Home</a>
+          <a href="sobre.html">Sobre</a>
+          <a href="projetos.html">Projetos</a>
+          <a href="certificados.html">Certificados</a>
+          <a href="contato.html">Contato</a>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© <span id="year">2026</span> Andriely Gamba</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="../js/script.js"></script>
+</body>
+</html>

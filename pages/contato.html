@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+
+  <script>
+    (function () {
+      var m = document.cookie.match(/(?:^|; )theme=([^;]*)/);
+      var t = m ? decodeURIComponent(m[1]) : (window.matchMedia && window.matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light");
+      document.documentElement.setAttribute("data-theme", t);
+    })();
+  </script>
+
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contato · Andriely Gamba</title>
+  <meta name="description" content="Fale com Andriely Gamba — estudante de Ensino Médio Técnico em Informática no UNASP Hortolândia." />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Anton&family=Baloo+2:wght@500;600;700;800&family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="../css/style.css" />
+</head>
+<body>
+
+  <!-- ============ NAV ============ -->
+  <header class="nav-wrap">
+    <nav class="nav-pill" aria-label="Navegação principal">
+      <a href="../index.html" class="nav-logo">AG<span class="dot">.</span></a>
+
+      <div class="nav-right">
+        <button class="theme-toggle" id="themeToggle" aria-label="Alternar modo claro/escuro" title="Alternar modo claro/escuro">🌙</button>
+
+        <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="navLinks" aria-label="Abrir menu">
+          <span></span><span></span><span></span>
+        </button>
+
+        <ul class="nav-links" id="navLinks">
+          <li><a href="../index.html">Home</a></li>
+          <li><a href="sobre.html">Sobre</a></li>
+          <li><a href="projetos.html">Projetos</a></li>
+          <li><a href="certificados.html">Certificados</a></li>
+          <li><a href="contato.html" class="active">Contato</a></li>
+        </ul>
+      </div>
+    </nav>
+  </header>
+
+  <!-- ============ CABEÇALHO ============ -->
+  <section class="page-head halftone">
+    <div class="deco float" style="top:14%; left:9%; width:30px;">
+      <svg viewBox="0 0 24 24"><path d="M12 1l2.7 6.6L21 9l-5 4.6L17.4 21 12 17.3 6.6 21 8 13.6 3 9l6.3-1.4L12 1z" fill="var(--pink)" stroke="var(--ink)" stroke-width="1.4"/></svg>
+    </div>
+    <div class="deco float-slow" style="top:18%; right:10%; width:32px;">
+      <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="10" fill="var(--blue)" stroke="var(--ink)" stroke-width="1.4"/></svg>
+    </div>
+    <div class="wrap">
+      <span class="eyebrow badge pink">bora conversar?</span>
+      <h1 class="stamp" style="margin-top:16px; font-size:clamp(2.6rem,10vw,5.5rem);">Contato</h1>
+    </div>
+  </section>
+
+  <!-- ============ CARDS DE CONTATO ============ -->
+  <section class="band band-paper">
+    <div class="wrap">
+      <div class="grid-3 reveal">
+        <a href="https://mail.google.com/mail/u/0/#inbox?compose=GTvVlcSDXXqCBZmHWMRNLRwqqhbWgXZlRqjQfcpsNHRhwZnRVkVPsxwQjtCGmbRdFJQWcFFrMjnNt" class="card-pop contact-card" style="text-decoration:none;">
+          <div class="card-icon" style="background:var(--pink); color:var(--on-dark);">✉️</div>
+          <h3 style="font-size:1.1rem;">E-mail</h3>
+          <p>Andrielygamba@gmail.com</p>
+        </a>
+        <a href="https://www.linkedin.com/in/andriely-gamba-141644429/" class="card-pop contact-card" style="text-decoration:none;">
+          <div class="card-icon" style="background:var(--blue); color:var(--on-dark);">💼</div>
+          <h3 style="font-size:1.1rem;">LinkedIn</h3>
+          <p>Andriely Gamba</p>
+        </a>
+        <a href="https://github.com/andrielygambaa" class="card-pop contact-card" style="text-decoration:none;">
+          <div class="card-icon" style="background:var(--purple); color:var(--surface-dark);">💻</div>
+          <h3 style="font-size:1.1rem;">GitHub</h3>
+          <p>andrielygambaa</p>
+        </a>
+        <a href="https://www.instagram.com/andriely.gamba/" class="card-pop contact-card" style="text-decoration:none;">
+          <div class="card-icon" style="background:var(--yellow);">📸</div>
+          <h3 style="font-size:1.1rem;">Instagram</h3>
+          <p>@andriely.gamba</p>
+        </a>
+        <a href="#" class="card-pop contact-card" style="text-decoration:none;">
+          <div class="card-icon" style="background:var(--green);">📱</div>
+          <h3 style="font-size:1.1rem;">WhatsApp</h3>
+          <p>(19) 98234-4331</p>
+        </a>
+        <div class="card-pop contact-card">
+          <div class="card-icon" style="background:var(--orange); color:var(--on-dark);">📍</div>
+          <h3 style="font-size:1.1rem;">Localização</h3>
+          <p>Hortolândia · SP</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ FORMULÁRIO (demonstração) ============ -->
+  <section class="band band-cream halftone">
+    <div class="wrap">
+      <div class="reveal" style="margin-bottom:30px;">
+        <span class="eyebrow badge blue">deixe uma mensagem</span>
+        <h2 style="font-size:clamp(1.8rem,5vw,2.4rem); margin-top:14px;">Me manda um oi</h2>
+      </div>
+
+      <div class="card-pop reveal" style="max-width:560px;">
+        <form class="contact-form" id="contactForm">
+          <div class="form-field">
+            <label for="nome">Nome</label>
+            <input type="text" id="nome" name="nome" placeholder="Como você se chama?" required />
+          </div>
+          <div class="form-field">
+            <label for="email">E-mail</label>
+            <input type="email" id="email" name="email" placeholder="seu@email.com" required />
+          </div>
+          <div class="form-field">
+            <label for="mensagem">Mensagem</label>
+            <textarea id="mensagem" name="mensagem" rows="4" placeholder="Conte o que você quer falar comigo..." required></textarea>
+          </div>
+          <button type="submit" class="btn btn-pink">Enviar mensagem ↗</button>
+          <p id="formNote" class="form-note"></p>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ FOOTER ============ -->
+  <footer>
+    <div class="wrap">
+      <div class="footer-top">
+        <div>
+          <div class="footer-title">Andriely Gamba</div>
+          <p style="opacity:0.7; margin-top:6px; max-width:320px;">Técnico em Informática · UNASP Hortolândia</p>
+        </div>
+        <div class="footer-links">
+          <a href="../index.html">Home</a>
+          <a href="sobre.html">Sobre</a>
+          <a href="projetos.html">Projetos</a>
+          <a href="certificados.html">Certificados</a>
+          <a href="contato.html">Contato</a>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© <span id="year">2026</span> Andriely Gamba</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="../js/script.js"></script>
+</body>
+</html>

@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+
+  <script>
+    (function () {
+      var m = document.cookie.match(/(?:^|; )theme=([^;]*)/);
+      var t = m ? decodeURIComponent(m[1]) : (window.matchMedia && window.matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light");
+      document.documentElement.setAttribute("data-theme", t);
+    })();
+  </script>
+
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Projetos · Andriely Gamba</title>
+  <meta name="description" content="Projetos desenvolvidos por Andriely Gamba durante o curso Técnico em Informática." />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Anton&family=Baloo+2:wght@500;600;700;800&family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="../css/style.css" />
+</head>
+<body>
+
+  <!-- ============ NAV ============ -->
+  <header class="nav-wrap">
+    <nav class="nav-pill" aria-label="Navegação principal">
+      <a href="../index.html" class="nav-logo">AG<span class="dot">.</span></a>
+
+      <div class="nav-right">
+        <button class="theme-toggle" id="themeToggle" aria-label="Alternar modo claro/escuro" title="Alternar modo claro/escuro">🌙</button>
+
+        <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="navLinks" aria-label="Abrir menu">
+          <span></span><span></span><span></span>
+        </button>
+
+        <ul class="nav-links" id="navLinks">
+          <li><a href="../index.html">Home</a></li>
+          <li><a href="sobre.html">Sobre</a></li>
+          <li><a href="projetos.html" class="active">Projetos</a></li>
+          <li><a href="certificados.html">Certificados</a></li>
+          <li><a href="contato.html">Contato</a></li>
+        </ul>
+      </div>
+    </nav>
+  </header>
+
+  <!-- ============ CABEÇALHO ============ -->
+  <section class="page-head halftone">
+    <div class="deco float" style="top:14%; left:8%; width:32px;">
+      <svg viewBox="0 0 24 24"><path d="M12 0 L14.5 9.5 L24 12 L14.5 14.5 L12 24 L9.5 14.5 L0 12 L9.5 9.5 Z" fill="var(--blue)" stroke="var(--ink)" stroke-width="1.4"/></svg>
+    </div>
+    <div class="deco float-slow" style="top:20%; right:9%; width:30px;">
+      <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="10" fill="var(--pink)" stroke="var(--ink)" stroke-width="1.4"/></svg>
+    </div>
+    <div class="wrap">
+      <span class="eyebrow badge blue">o que eu já construí</span>
+      <h1 class="stamp" style="margin-top:16px; font-size:clamp(2.6rem,10vw,5.5rem);">Projetos</h1>
+    </div>
+  </section>
+
+  <!-- ============ GRID DE PROJETOS ============ -->
+  <section class="band band-paper">
+    <div class="wrap">
+
+      <p class="postit reveal">
+        Aqui você vai encontrar um pouco sobre os meus projetos desenvolvidos ao longo da minha trajetória. São trabalhos que representam minha criatividade, meus conhecimentos e tudo o que venho aprendendo na área de tecnologia e design. Cada projeto é uma oportunidade de colocar minhas ideias em prática, desenvolver novas habilidades e evoluir cada vez mais.
+
+      </p>
+
+      <div class="grid-3">
+
+        <!-- ---------- PROJETO 1 ---------- -->
+        <div class="card-pop tape-card reveal">
+          <div class="tape" style="left:30%;"></div>
+
+          <!-- 🖼️ QUADRADINHO DE IMAGEM: troque este bloco por <img src="../img/projeto1.jpg" alt="..."> -->
+          <div class="thumb-slot"> <img src="../img/Sistema de Log in e Sign in.png" alt="Sistema de Log in e Sign in"></div>
+
+          <h3>Sistema de Login e Sign-in</h3>
+          <div class="tag-row">
+            <span class="tag">Figma</span>
+          </div>
+          <p>Interface de Autenticação (UI no Figma)</p>
+
+          <details class="more">
+            <summary class="btn btn-outline">Ver mais ↓</summary>
+            <div class="more-content">
+              <p>Design de interface em dark mode com iluminação em degradê neon (roxo e azul), planejado no Figma para oferecer um acesso simples e ágil onde o usuário insere suas credenciais (e-mail/senha), escolhe ser lembrado na plataforma e alterna facilmente para a tela de cadastro caso ainda não possua conta.
+              </p>
+              <div class="card-actions">
+                <a href="https://www.figma.com/@andrielygamba" class="btn btn-yellow">Ver demo ↗</a>
+              </div>
+            </div>
+          </details>
+        </div>
+
+        <!-- ---------- PROJETO 2 ---------- -->
+        <div class="card-pop tape-card reveal">
+          <div class="tape" style="left:30%; background:rgba(255,62,138,0.75);"></div>
+
+          <div class="thumb-slot"> <img src="../img/Sweet Noel Foto.png" alt="Site Sweet Noel"></div>
+
+          <h3>Sweet Noel</h3>
+          <div class="tag-row">
+            <span class="tag">HTML</span>
+            <span class="tag">CSS3</span>
+            <span class="tag">JavaScript</span>
+          </div>
+          <p>Uma loja temática de Natal que oferece doces, presentes e itens decorativos para tornar a celebração ainda mais especial.</p>
+
+          <details class="more">
+            <summary class="btn btn-outline">Ver mais ↓</summary>
+            <div class="more-content">
+              <p>
+                A Sweet Noel foi um projeto que desenvolvi com a proposta de criar uma experiência natalina encantadora, unindo confeitaria, presentes e decoração em uma única loja. O projeto foi pensado para transmitir toda a magia e o aconchego do Natal, oferecendo doces, objetos decorativos e presentes especiais. Cada detalhe da identidade e da proposta da loja foi desenvolvido para criar uma experiência temática, acolhedora e cheia de personalidade.
+              </p>
+              <div class="card-actions">
+                <a href="https://github.com/andrielygambaa/SweetNoel" class="btn btn-blue">Ver protótipo ↗</a>
+              </div>
+            </div>
+          </details>
+        </div>
+
+        <!-- ---------- PROJETO 3 ---------- -->
+        <div class="card-pop tape-card reveal">
+          <div class="tape" style="left:30%; background:rgba(59,91,255,0.75);"></div>
+
+          <div class="thumb-slot"><img src="../img/Mobile spotify.png" alt="Mobile User Inteface Spotify"></div>
+
+          <h3>Mobile User Inteface Spotify</h3>
+          <div class="tag-row">
+            <span class="tag">Figma</span>
+          </div>
+          <p>Interface Spotify (UI no Figma)</p>
+
+          <details class="more">
+            <summary class="btn btn-outline">Ver mais ↓</summary>
+            <div class="more-content">
+              <p>
+                Neste projeto, desenvolvi no Figma uma interface inspirada no Spotify, explorando conceitos de UI/UX Design, organização visual e experiência do usuário. O projeto teve como foco criar uma navegação intuitiva e uma identidade visual moderna, utilizando elementos como playlists, músicas, álbuns e categorias de forma organizada e funcional.
+              </p>
+              <div class="card-actions">
+                <a href="https://www.figma.com/design/3CWCvuGazK63ahb13zhLAJ/Untitled?t=OaKNH1dRlpYYj2OW-0" class="btn btn-yellow">Ver demo ↗</a>
+              </div>
+            </div>
+          </details>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ FOOTER ============ -->
+  <footer>
+    <div class="wrap">
+      <div class="footer-top">
+        <div>
+          <div class="footer-title">Andriely Gamba</div>
+          <p style="opacity:0.7; margin-top:6px; max-width:320px;">Técnico em Informática · UNASP Hortolândia</p>
+        </div>
+        <div class="footer-links">
+          <a href="../index.html">Home</a>
+          <a href="sobre.html">Sobre</a>
+          <a href="projetos.html">Projetos</a>
+          <a href="certificados.html">Certificados</a>
+          <a href="contato.html">Contato</a>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© <span id="year">2026</span> Andriely Gamba</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="../js/script.js"></script>
+</body>
+</html>
